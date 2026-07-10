@@ -1,0 +1,201 @@
+--------------------------- BONUS SIMULATION REPORT ---------------------------
+Method: Initial Data Deletion (Lecture 10) used for Transient Analysis.
+
+==========================================
+Scenario: Algorithm 1
+Detected Transient Phase (Knee): 30169.98 seconds
+Calculated optimal l: 60400
+---------------------------------
+Done 5 Steady-State Replications
+a) Mean Wait: 0.7588 +/- 0.0259 sec
+b) Mean Throughput: 1.9955 jobs/sec
+c) Mean Total Utilization: 74.83%
+d) Mean Utilization per Node:
+   2      Slow     95.28%
+   3      Slow     94.03%
+   4      Slow     92.74%
+   5      Slow     91.22%
+   6      Slow     89.56%
+   7      Medium   82.16%
+   8      Medium   78.20%
+   9      Medium   73.31%
+   10     Fast     52.74%
+   11     Fast     42.32%
+   12     Fast     31.53%
+
+==========================================
+Scenario: Algorithm 2 (d=0)
+Detected Transient Phase (Knee): 9769.30 seconds
+Calculated optimal l: 19300
+---------------------------------
+Done 6 Steady-State Replications
+a) Mean Wait: 0.2437 +/- 0.0114 sec
+b) Mean Throughput: 1.9988 jobs/sec
+c) Mean Total Utilization: 62.73%
+d) Mean Utilization per Node:
+   2      Slow     80.89%
+   3      Slow     76.59%
+   4      Slow     71.95%
+   5      Slow     66.54%
+   6      Slow     59.75%
+   7      Medium   44.10%
+   8      Medium   35.50%
+   9      Medium   27.30%
+   10     Fast     82.45%
+   11     Fast     76.32%
+   12     Fast     68.60%
+
+==========================================
+Scenario: Algorithm 2 (d=1)
+Detected Transient Phase (Knee): 17284.07 seconds
+Calculated optimal l: 34350
+---------------------------------
+Done 5 Steady-State Replications
+a) Mean Wait: 1.0650 +/- 0.0142 sec
+b) Mean Throughput: 1.9981 jobs/sec
+c) Mean Total Utilization: 56.67%
+d) Mean Utilization per Node:
+   2      Slow     68.75%
+   3      Slow     63.21%
+   4      Slow     57.26%
+   5      Slow     50.56%
+   6      Slow     43.22%
+   7      Medium   29.32%
+   8      Medium   22.42%
+   9      Medium   16.71%
+   10     Fast     94.00%
+   11     Fast     90.94%
+   12     Fast     86.94%
+
+==========================================
+Scenario: Algorithm 2 (d=2)
+Detected Transient Phase (Knee): 8214.33 seconds
+Calculated optimal l: 16150
+---------------------------------
+Done 5 Steady-State Replications
+a) Mean Wait: 2.1761 +/- 0.0165 sec
+b) Mean Throughput: 2.0028 jobs/sec
+c) Mean Total Utilization: 54.15%
+d) Mean Utilization per Node:
+   2      Slow     61.69%
+   3      Slow     56.10%
+   4      Slow     50.67%
+   5      Slow     43.97%
+   6      Slow     37.94%
+   7      Medium   24.70%
+   8      Medium   18.74%
+   9      Medium   13.54%
+   10     Fast     97.66%
+   11     Fast     96.27%
+   12     Fast     94.35%
+
+==========================================
+Scenario: Algorithm 2 (d=3)
+Detected Transient Phase (Knee): 60.00 seconds
+Calculated optimal l: 0
+---------------------------------
+Done 5 Steady-State Replications
+a) Mean Wait: 3.4479 +/- 0.0135 sec
+b) Mean Throughput: 2.0011 jobs/sec
+c) Mean Total Utilization: 53.13%
+d) Mean Utilization per Node:
+   2      Slow     58.62%
+   3      Slow     53.15%
+   4      Slow     47.63%
+   5      Slow     41.48%
+   6      Slow     35.32%
+   7      Medium   23.07%
+   8      Medium   17.43%
+   9      Medium   12.83%
+   10     Fast     99.04%
+   11     Fast     98.43%
+   12     Fast     97.45%
+
+==========================================
+Scenario: Algorithm 2 (d=4)
+Detected Transient Phase (Knee): 60.00 seconds
+Calculated optimal l: 0
+---------------------------------
+Done 5 Steady-State Replications
+a) Mean Wait: 4.7955 +/- 0.0229 sec
+b) Mean Throughput: 1.9997 jobs/sec
+c) Mean Total Utilization: 52.38%
+d) Mean Utilization per Node:
+   2      Slow     56.96%
+   3      Slow     51.54%
+   4      Slow     45.91%
+   5      Slow     39.73%
+   6      Slow     33.80%
+   7      Medium   21.95%
+   8      Medium   16.58%
+   9      Medium   11.96%
+   10     Fast     99.55%
+   11     Fast     99.31%
+   12     Fast     98.91%
+
+==========================================
+Scenario: Algorithm 2 (d=5)
+Detected Transient Phase (Knee): 60.00 seconds
+Calculated optimal l: 0
+---------------------------------
+Done 5 Steady-State Replications
+a) Mean Wait: 6.2252 +/- 0.0481 sec
+b) Mean Throughput: 1.9976 jobs/sec
+c) Mean Total Utilization: 52.28%
+d) Mean Utilization per Node:
+   2      Slow     55.72%
+   3      Slow     50.81%
+   4      Slow     45.12%
+   5      Slow     39.71%
+   6      Slow     34.03%
+   7      Medium   22.06%
+   8      Medium   16.65%
+   9      Medium   12.10%
+   10     Fast     99.79%
+   11     Fast     99.67%
+   12     Fast     99.47%
+
+==========================================
+Scenario: Algorithm 2 (d=10)
+Detected Transient Phase (Knee): 60.00 seconds
+Calculated optimal l: 0
+---------------------------------
+Done 5 Steady-State Replications
+a) Mean Wait: 13.6842 +/- 0.0835 sec
+b) Mean Throughput: 2.0009 jobs/sec
+c) Mean Total Utilization: 52.25%
+d) Mean Utilization per Node:
+   2      Slow     56.09%
+   3      Slow     50.92%
+   4      Slow     45.36%
+   5      Slow     39.47%
+   6      Slow     33.03%
+   7      Medium   21.72%
+   8      Medium   16.47%
+   9      Medium   11.79%
+   10     Fast     99.95%
+   11     Fast     99.96%
+   12     Fast     99.96%
+
+==========================================
+Scenario: Algorithm 2 (d=20)
+Detected Transient Phase (Knee): 3554.73 seconds
+Calculated optimal l: 6950
+---------------------------------
+Done 5 Steady-State Replications
+a) Mean Wait: 28.6427 +/- 0.0906 sec
+b) Mean Throughput: 1.9996 jobs/sec
+c) Mean Total Utilization: 52.21%
+d) Mean Utilization per Node:
+   2      Slow     55.91%
+   3      Slow     50.89%
+   4      Slow     45.23%
+   5      Slow     39.20%
+   6      Slow     33.55%
+   7      Medium   21.94%
+   8      Medium   16.14%
+   9      Medium   11.74%
+   10     Fast     99.89%
+   11     Fast     99.90%
+   12     Fast     99.92%
+
